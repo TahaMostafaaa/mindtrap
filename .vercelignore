@@ -1,0 +1,15 @@
+# Never upload secrets — Vercel regenerates firebase-config.js at build time
+# from environment variables.
+.env
+.env.local
+firebase-config.js
+
+# Local-only files
+.git/
+.DS_Store
+.screenshots/
+node_modules/
+tests/node_modules/
+
+# Tests aren't needed by the deployed site (engine.js carries the rules).
+tests/

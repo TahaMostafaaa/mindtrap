@@ -1,0 +1,16 @@
+# Local environment / Firebase config — do NOT commit
+.env
+.env.local
+firebase-config.js
+
+# Editor / OS noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Test / build artifacts
+tests/node_modules/
+node_modules/
+.screenshots/
+.vercel
